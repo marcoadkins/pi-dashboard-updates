@@ -1,0 +1,19 @@
+# Settings for the wall dashboard. The Pi reads this file every 5 minutes, and a change is on the screen
+# within about 10 minutes. Keep the quotes around names and addresses.
+# Anyone can read this file. Passwords and calendar links belong in dashboard.toml on the SD card.
+
+timezone = "America/New_York"
+
+[weather]
+place = "Boardman, Ohio"
+latitude = 41.0242
+longitude = -80.6629
+
+[news]
+# Any RSS or Atom address works.
+feeds = [
+  { name = "WKBN Youngstown", url = "https://www.wkbn.com/news/local-news/feed/" },
+  { name = "NPR", url = "https://feeds.npr.org/1001/rss.xml" },
+  { name = "BBC World", url = "https://feeds.bbci.co.uk/news/world/rss.xml" },
+  { name = "Ars Technica", url = "https://feeds.arstechnica.com/arstechnica/index" },
+]
