@@ -17,3 +17,7 @@ feeds = [
   { name = "BBC World", url = "https://feeds.bbci.co.uk/news/world/rss.xml" },
   { name = "Ars Technica", url = "https://feeds.arstechnica.com/arstechnica/index" },
 ]
+
+[printer]
+# The address of a Flashforge AD5X on the home network. Without it, no 3D printer is shown.
+address = "10.0.0.245"
