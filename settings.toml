@@ -4,6 +4,16 @@
 
 timezone = "America/New_York"
 
+# The screens, in this order, and how many seconds each one stays. Leave one out to hide it. The printer only
+# comes up while it prints.
+screens = [
+  { name = "home", seconds = 30 },
+  { name = "calendar", seconds = 15 },
+  { name = "weather", seconds = 15 },
+  { name = "printer", seconds = 15 },
+  { name = "news", seconds = 15 },
+]
+
 [weather]
 place = "Boardman, Ohio"
 latitude = 41.0242
